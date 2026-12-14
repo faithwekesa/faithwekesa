@@ -11,6 +11,7 @@ Open to software engineering roles and freelance projects.
 <a href="https://personal-website-bay-one-27.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2f7d6b?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/faith-nasimiyu-wekesa/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://mail.google.com/mail/?view=cm&to=faithwekesanas@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+[![faithwekesa's GitHubCard](https://githubcard.com/faithwekesa.svg?d=x7GAQb_-pxu2)](https://githubcard.com/faithwekesa/card?utm_source=github&utm_medium=readme) 
 
 ## 🚀 What I'm working on now:
 
